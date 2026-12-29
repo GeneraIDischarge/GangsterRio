@@ -1,6 +1,6 @@
 # Gangstar Rio: City of Saints Revived
 
-> Gangstar Rio: City of Saints is a game by Gameloft. This is a non-commercial fan project, not affiliated with Gameloft. This repo is my private archive: please don't share the files in it.
+> Gangstar Rio: City of Saints is a game by Gameloft. This is a non-commercial fan project, not affiliated with Gameloft.
 
 **Download: [Releases]()** (Android, 64-bit)
 
