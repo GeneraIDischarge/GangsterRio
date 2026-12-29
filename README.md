@@ -19,8 +19,8 @@ The game came out in 2011 for 32-bit phones, and phones made today can't run it 
 - **Real shadows** for people, cars and lampposts, in place of the round spots.
 - **Better cars.** Round wheels, sharper paint, lamps and grilles in 3D.
 - **Sharper streets and pavements.**
-- **Busier streets.** More cars and more people, and traffic that finds its way around a jam.
-- **Fairer police.** They arrive from out of sight, no longer appearing in front of you.
+- **Busier streets.** More cars and more people, and more advanced traffic AI.
+- **Fairer police.** They arrive from out of sight, no longer spawning in front of you.
 - **New movement, camera and aiming.** Running is smoother, the camera stays where you turn it, and aim goes for attackers first.
 - **Bodyguards** who fight, follow and drive with you. (In Mod Menu)
 - **No more loading stutter** while driving.
