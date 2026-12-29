@@ -24,7 +24,7 @@ The game came out in 2011 for 32-bit phones, and phones made today can't run it 
 - **New movement, camera and aiming.** Running is smoother, the camera stays where you turn it, and aim goes for attackers first.
 - **Bodyguards** who fight, follow and drive with you. (In Mod Menu)
 - **No more loading stutter** while driving.
-
+- **Mod Menu** Press Volume Down 3 times - You can customize how its opened inside the menu.
 ![Traffic](screenshots/traffic.jpg)
 
 ## Your own look
