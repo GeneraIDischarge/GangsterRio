@@ -62,6 +62,9 @@ I play it on an Honor tablet with a Snapdragon chip. I haven't tried it on other
 
 - Continues bug support and better performance on the lowest end devices.
 
+## Support Me
+- **[Buy me a coffee](https://buymeacoffee.com/generaldischarge)**
+
 ## Credits
 
 - **GeneraIDischarge**: the revival
