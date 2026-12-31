@@ -4,7 +4,7 @@ https://github.com/user-attachments/assets/6476d340-d43c-4b50-9d5a-e0a383c6d0f4
 
 > Gangstar Rio: City of Saints is a game by Gameloft. This is a non-commercial fan project, not affiliated with Gameloft.
 
-**[Download GangsterRio – Android (64-bit)](https://github.com/GeneraIDischarge/GangsterRio/releases/tag/1.0.0)**
+**[Download GangsterRio)](https://github.com/GeneraIDischarge/GangsterRio/releases/tag/1.0.0)**
  (Android, 64-bit)
 
 ![Copacabana](screenshots/copacabana.jpg)
